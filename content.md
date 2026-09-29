@@ -52,7 +52,8 @@ publications:
       tldr: "Proposes a risk-aware facial-image retrieval framework that fuses uncertainty estimation & conformal prediction with self-supervised (DINO) feature learning to reduce risky misidentifications. Shows on SCFace that accuracy improves and confidence-driven, dynamic result-set restrictions let the system control retrieval risk."
       image: "images/MS_Thesis.png"
       links:
-        paper: ""
+        website: "https://muhammademmadsiddiqui.github.io/A-Step-Forward-Towards-Trustworthy-Risk-Aware-Facial-Retrieval-RA-FR-/"
+        paper: "https://arxiv.org/pdf/2607.16279"
     - year: "2023"
       title: "Mango Farming Optimization With AI: Boosting Cultivation Efficiency"
       authors: "<strong>Syed Umaid Ahmed</strong>, <strong>Muhammad Emmad Siddiqui</strong>"
