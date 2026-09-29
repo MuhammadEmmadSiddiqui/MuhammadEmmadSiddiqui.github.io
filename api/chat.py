@@ -11,7 +11,7 @@ from flask_cors import CORS
 
 # ── Allowed origins (restrict to your GitHub Pages domain + local dev) ────────
 ALLOWED_ORIGINS = [
-    "https://muhammademmasiddiqui.github.io",
+    "https://muhammademmadsiddiqui.github.io",
     "https://MuhammadEmmadSiddiqui.github.io",
     "http://localhost:8080",
     "http://localhost:8000",
@@ -44,8 +44,9 @@ Keep answers brief (2–4 sentences) unless more detail is clearly needed.
   * Evaluated on the SCFace dataset; achieves statistically controlled retrieval risk
 
 == Work Experience ==
-- Data Scientist at GSK (GlaxoSmithKline) — Global Supply Chain Tech, building computer vision solutions
-- Teaching Assistant at FAST NUCES for Advanced Computer Vision (post-grad) with Dr. Maria (from Jul 2025)
+- Research Assistant at FAST NUCES
+- Teaching Assistant at FAST NUCES for Advanced Computer Vision (postgraduate) with Dr. Maria (from Jul 2025)
+- Data Scientist at GSK (GlaxoSmithKline) — developing AI-driven solutions for the global supply chain
 
 == Publications ==
 1. "A Step Forward Towards Trustworthy Risk-Aware Facial Retrieval (RA-FR)" — MS Thesis, FAST NUCES, 2025
@@ -99,7 +100,7 @@ def chat():
     try:
         client = Groq(api_key=api_key)
         completion = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user",   "content": message},
