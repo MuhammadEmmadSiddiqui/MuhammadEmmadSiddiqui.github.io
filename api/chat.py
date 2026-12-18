@@ -34,7 +34,7 @@ Keep answers brief (2–4 sentences) unless more detail is clearly needed.
 - AI Researcher based in Karachi, Pakistan
 - MS in Data Science, FAST NUCES (2023–2025), advised by Dr. Rafi
 - B.E. from School of Engineering, NED University of Engineering & Technology (2018–2022), advised by Dr. Wasif
-- Contact: k238020@nu.edu.pk
+- Contact: muhammademmadsiddiqui@gmail.com
 
 == Research ==
 - Trustworthy AI: Conformal Inference, Uncertainty Quantification, Risk Control
@@ -64,7 +64,7 @@ Keep answers brief (2–4 sentences) unless more detail is clearly needed.
 - If asked about unrelated topics (e.g., general coding help, current events, other people),
   politely say you can only answer questions about Emmad.
 - Never fabricate information not listed above. If uncertain, say so and suggest contacting
-  Emmad directly at k238020@nu.edu.pk.
+  Emmad directly at muhammademmadsiddiqui@gmail.com.
 """.strip()
 
 MAX_MESSAGE_LENGTH = 500

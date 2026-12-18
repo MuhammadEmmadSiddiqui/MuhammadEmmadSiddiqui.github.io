@@ -4,9 +4,9 @@
 ```yaml
 about:
   content: |
-    Hi there! I'm an AI researcher and a MS graduate in Data Science from <strong>FAST NUCES</strong> <img src="images/FAST-NU.png" alt="FAST Logo" style="height:1em; vertical-align:middle;">, advised by <strong><a href="https://khi.nu.edu.pk/personnel/dr-muhammad-rafi-phd/" style="color: DarkSlateBlue;">Dr. Rafi</a></strong>. I obtained my B.E. degree from the <strong>School of Engineering, NED University</strong> <img src="images/logo_300x200.png" alt="NED Logo" style="height:1em; vertical-align:middle;">. Previously, I worked as a Research Assistant at FAST NUCES and was appointed as a Teaching Assistant for the postgraduate <strong>Advanced Computer Vision</strong> course under <strong><a href="https://khi.nu.edu.pk/personnel/dr-maria-siddiqua-phd/" style="color: DarkSlateBlue;">Dr. Maria</a></strong>. Additionally, I worked as a Data Scientist at <img src="images/GSK.png" alt="GSK Logo" style="height:1em; vertical-align:middle;">, developing AI-driven solutions for their global supply chain.  
+    Hi there! I'm an AI researcher and an MS graduate in Data Science from <strong>FAST NUCES</strong> <img src="images/FAST-NU.png" alt="FAST Logo" style="height:1em; vertical-align:middle;">, advised by <strong><a href="https://khi.nu.edu.pk/personnel/dr-muhammad-rafi-phd/" style="color: DarkSlateBlue;">Dr. Rafi</a></strong>. I obtained my B.E. degree from the <strong>School of Engineering, NED University</strong> <img src="images/logo_300x200.png" alt="NED Logo" style="height:1em; vertical-align:middle;">. Previously, I worked as a Research Assistant at FAST NUCES and was appointed as a Teaching Assistant for the postgraduate <strong>Advanced Computer Vision</strong> course under <strong><a href="https://khi.nu.edu.pk/personnel/dr-maria-siddiqua-phd/" style="color: DarkSlateBlue;">Dr. Maria</a></strong>. Additionally, I worked as a Data Scientist at <img src="images/GSK.png" alt="GSK Logo" style="height:1em; vertical-align:middle;">, developing AI-driven solutions for their global supply chain.
 
-   My research focuses on Trustworthy AI, utilizing Conformal Inference and Uncertainty Quantification to build statistically reliable machine learning systems. My work is rooted in risk-aware decision-making for Computer Vision and Natural Language Processing..
+   My research is in trustworthy machine learning. I am interested in one central question: when can we trust a model's output, especially when the data it sees differs from the data it was trained on? I approach this through three questions. (1) How can a model recognize what it does not know and communicate that uncertainty in a way people can rely on? [ICPR'26](https://arxiv.org/pdf/2607.16279) (2) How do models, including large vision-language models, behave under natural changes in their input, and how should we measure this? [under review] (3) How can we build models that remain reliable in high-stakes settings such as medical imaging, where errors are costly?
 
 ```
 
@@ -15,10 +15,11 @@ about:
 ```yaml
 research:
   items:
-    - keyword: "Trustworthy AI"
-      description: "Conformal Inference, Uncertainty Quantification, and Risk Control."
-    - keyword: "Alignment of Foundation Models"
-      description: "Applying statistical guarantees to LLMs and VLMs to ensure robust and safe behavior."
+    - keyword: "Trustworthy Machine Learning"
+    - keyword: "Uncertainty Quantification"
+    - keyword: "Robustness under Distribution Shift"
+    - keyword: "Reliable Foundation Models"
+    - keyword: "AI for Healthcare"
   invite: "I am very excited about potential collaboration opportunities! If you share similar research interests and find my work interesting, I warmly welcome you to contact me via email!"
 ```
 
@@ -26,6 +27,10 @@ research:
 ```yaml
 news:
   items:
+    - date: "Nov 2026"
+      content: "📄 One paper under review at CVPR 2027."
+    - date: "Nov 2026"
+      content: "📄 One paper under review at Expert Systems with Applications (Q1 journal)."
     - date: "Apr 2026"
       content: '🎉 Paper *"A Step Forward Towards Trustworthy Risk-Aware Facial Retrieval (RA-FR)"* accepted at **ICPR 2026** (28th International Conference on Pattern Recognition), Lyon, France!'
     - date: "Nov 2025"
@@ -101,7 +106,7 @@ contact:
   items:
     - type: "email"
       icon: "fas fa-envelope"
-      content: "k238020@nu.edu.pk"
+      content: "muhammademmadsiddiqui@gmail.com"
     - type: "location"
       icon: "fas fa-map-marker-alt"
       content: "Karachi, Pakistan"
